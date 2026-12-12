@@ -1,0 +1,10 @@
+{
+  "name":"CASE 607 — THE MENTALIST",
+  "short_name":"CASE 607",
+  "description":"Some details are better discovered.",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#151210",
+  "theme_color":"#151210",
+  "icons":[{"src":"favicon.png","sizes":"192x192","type":"image/png"}]
+}
